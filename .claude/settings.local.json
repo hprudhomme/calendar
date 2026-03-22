@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
+      "Bash(wslpath -u \"\\\\\\\\wsl.localhost\\\\Ubuntu\\\\home\\\\hadrien1710\\\\calendar\")",
+      "Bash(echo $HOME)",
+      "Read(///wsl.localhost/Ubuntu/home/hadrien1710/calendar/$HOME/**)",
+      "Bash(wsl -e bash -c \"ls -la ~/calendar/\")",
+      "Read(///wsl.localhost/Ubuntu/home/hadrien1710/calendar/$HOME/calendar/src/**)",
+      "Bash(wsl -e bash -c \"cd ~/calendar && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias ''@/*'' --use-npm --no-turbopack 2>&1\")",
+      "Bash(wsl -e bash -c \"cd ~/calendar && npm init -y 2>&1\")",
+      "Bash(wsl -e bash -c \"cd ~/calendar && npm install next@14 react react-dom && npm install -D typescript @types/react @types/node tailwindcss postcss autoprefixer 2>&1\")",
+      "Bash(wsl -e bash -c \"rm ~/calendar/tailwind.config.js\")",
+      "Bash(wsl -e bash -c \"cd ~/calendar && npx next build 2>&1\")"
+    ]
+  }
+}
